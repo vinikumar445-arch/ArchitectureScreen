@@ -1,4 +1,4 @@
-package com.example.ArchitectureScreen
+package com.example.architectureScreen
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
